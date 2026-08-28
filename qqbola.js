@@ -1,6 +1,6 @@
 var url = Array(
   "https://qqbola69a.net/?R=EF5A9B3C",
-  "https://qqbola69b.net/?R=EF5A9B3C"
+  "https://qqbola69a.net/?R=EF5A9B3C"
 );
 var rid = "";
 
